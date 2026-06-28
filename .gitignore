@@ -1,0 +1,20 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Project-generated output
+parsed_logs.txt
+*.blf
+*.dbc
+*.log
+
+# OS / editor noise
+.DS_Store
+.vscode/
